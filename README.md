@@ -31,9 +31,9 @@ MingYiRx 是一个本地运行、默认隐私安全的名老中医纵向处方�
 
 它不分析疗效、安全性、处方合理性、机制或诊断性能。
 
-当前开源版本为 `0.16.0`：除既有纵向、组合和网络分析外，支持严格主队列之外的精确单病种/合并病临床表型、性别与首诊年龄分层、合并病与相应单病种的患者等权加减差，以及患者—年度处方构成和加减演变。年度页面使用折线图展示所选药味的年度覆盖率或患者等权加减频率，未公开年份断线且不补零。首诊、加味、减味、合并病对照和年度页面显示患者等权的最常记录克数、该值的患者数和占比；组内并列最高频值会全部标注。只接受明确记录为 `g` 的数值，单独执行公开门槛，不换算、不插补，也不输出推荐剂量。
+当前版本为 `0.16.0`：除既有纵向、组合和网络分析外，支持严格主队列之外的精确单病种/合并病临床表型、性别与首诊年龄分层、合并病与相应单病种的患者等权加减差，以及患者—年度处方构成和加减演变。年度页面使用折线图展示所选药味的年度覆盖率或患者等权加减频率，未公开年份断线且不补零。首诊、加味、减味、合并病对照和年度页面显示患者等权的最常记录克数、该值的患者数和占比；组内并列最高频值会全部标注。只接受明确记录为 `g` 的数值，单独执行公开门槛，不换算、不插补，也不输出推荐剂量。
 
-本仓库以 MIT 许可证发布通用代码与合成示例，不附带患者数据或当前临床研究网页。历史网页演示不代表最新软件版本。
+本仓库的通用代码与合成示例采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，不附带患者数据或当前临床研究网页。历史网页演示不代表最新软件版本。
 
 ## 为什么不是直接整理原论文脚本
 
@@ -228,7 +228,8 @@ for review metadata, merge constraints and required baseline comparisons.
 
 ## Public release and installation
 
-Version 0.16.0 is licensed under [MIT](LICENSE). Python 3.11 or newer is required.
+This revision uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Earlier MIT releases retain their terms. Python 3.11 or newer is required.
 The core has no third-party runtime dependencies. Install with `pip install .`;
 workbook import additionally requires `pip install ".[excel]"`.
 
